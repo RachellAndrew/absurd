@@ -236,3 +236,11 @@ extent to which it can be copyrighted, the Apache 2.0 license should be assumed.
 - [Examples](https://github.com/earendil-works/absurd/tree/main/sdks/typescript/examples)
 - [Issue Tracker](https://github.com/earendil-works/absurd/issues)
 - License: [Apache-2.0](https://github.com/earendil-works/absurd/blob/main/LICENSE)
+
+
+## Terms of Use
+This project is free for non-commercial study and personal use.
+Commercial licensing requires explicit written permission from the maintainer.
+Forking for personal learning is permitted.
+## Feedback
+Open an issue for questions.
