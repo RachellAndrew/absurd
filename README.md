@@ -244,3 +244,10 @@ Commercial licensing requires explicit written permission from the maintainer.
 Forking for personal learning is permitted.
 ## Feedback
 Open an issue for questions.
+
+
+## Platform Notes
+Behaviour can vary between Linux, macOS and Windows.
+Platform-specific bugs should include OS details in reports.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
